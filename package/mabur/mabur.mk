@@ -170,7 +170,16 @@ MABUR_SITE = https://github.com/notsudogood/mabur
 # gs19 and gs21 (gs20 was cancelled mid-build and folded into gs21). The bundle changed, so the first start refreshes
 # /etc/mabur.toml once (calibration, a hand-set floor and the camera
 # preset carried).
-MABUR_VERSION = 31fb025026da8c7f68a5a05e63ce47bf75f343d5
+# b5500065 (2026-12-04, d22): the config refresh's clean-slate wipe records
+# its epoch on an unedited /etc/mabur.toml. On this 4.9 overlayfs that file
+# is reported as /rom/etc/mabur.toml itself, so the copy failed ("are the
+# same file"), the epoch was never written, the wipe re-ran at every start,
+# and the first edit after a flash (a calibration) was gone at the next
+# boot. A config left with neither epoch nor stamp now takes the normal
+# refresh (calibration carried). Nothing else on the drone changed since
+# d21 (the rest is GS-side). No wire change: pairs with gs19, gs21-gs25. The
+# bundle did not change.
+MABUR_VERSION = b5500065c7951c12831ad6b5329b2c321f8c180c
 MABUR_SITE_METHOD = git
 MABUR_LICENSE = MIT
 MABUR_SUPPORTS_IN_SOURCE_BUILD = NO
