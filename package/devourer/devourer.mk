@@ -51,7 +51,8 @@ DEVOURER_SITE = https://github.com/notsudogood/devourer
 # radio.spur_ext, off by default), the upper 80 MHz blocks' second spike
 # (5800 MHz in 149-161, 5880 in 165-177) gets a CSI-mask weight too, and
 # the mask clean covers that entry. Untested on air.
-DEVOURER_VERSION = 464e8a405fc906fccb558d09dc5e1e4764e91069
+# 3c8a92d (uplink-slot experiment): runtime TBTT hold / EDCA / TX lifetime.
+DEVOURER_VERSION = 3c8a92d5cd07e95368d65e7fdb1298df2bc1f951
 DEVOURER_SITE_METHOD = git
 DEVOURER_LICENSE = GPL-2.0
 DEVOURER_LICENSE_FILES = LICENSE

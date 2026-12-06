@@ -179,7 +179,9 @@ MABUR_SITE = https://github.com/notsudogood/mabur
 # refresh (calibration carried). Nothing else on the drone changed since
 # d21 (the rest is GS-side). No wire change: pairs with gs19, gs21-gs25. The
 # bundle did not change.
-MABUR_VERSION = b5500065c7951c12831ad6b5329b2c321f8c180c
+# 4c882b69 (uplink-slot experiment branch, not mainline): the drone beacons every
+# 49 TU and holds its TX after each tick for the GS reports; carrier sense off.
+MABUR_VERSION = 4c882b69812ee28e24f519a6824fb6550fba9c9d
 MABUR_SITE_METHOD = git
 MABUR_LICENSE = MIT
 MABUR_SUPPORTS_IN_SOURCE_BUILD = NO
